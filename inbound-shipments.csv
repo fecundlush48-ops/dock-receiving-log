@@ -1,0 +1,5 @@
+bay,carrier,pallets,status,shift
+BAY-01,SwiftHaul,18,OK,Morning
+BAY-02,PrimeFreight,12,ok,Morning
+BAY-03,Metroline,20,Damaged,Afternoon
+BAY-04,SwiftHaul,15,ok,AFternoon
